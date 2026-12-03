@@ -1,3 +1,5 @@
+# A modified version of Proxmox VMA build logic from NixOS
+# https://github.com/NixOS/nixpkgs/blob/3b5aab53c1eb8a889f3ad25d97f003c096234a9a/nixos/modules/virtualisation/proxmox-image.nix#L237
 {
   lib,
   pkgs,
